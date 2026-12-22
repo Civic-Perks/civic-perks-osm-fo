@@ -4,21 +4,21 @@
   "iso": "FO",
   "name": "Faroe Islands"
  },
- "at": "2026-12-09T21:09:30Z",
+ "at": "2026-12-22T09:28:43Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 13113,
+ "count": 13117,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 13113,
-   "bytes": 877458,
+   "count": 13117,
+   "bytes": 877914,
    "south": 57.5958,
    "north": 65.2634
   }
  ],
- "bytes": 877458,
+ "bytes": 877914,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,12 +29,21 @@
    {
     "file": "cities/part-0001.json",
     "count": 2186,
-    "bytes": 162022,
+    "bytes": 162031,
     "south": 61.3333,
     "north": 62.3931
    }
   ],
-  "bytes": 162022
+  "bytes": 162031
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T09:28:43Z",
+  "count": 757,
+  "routes": 90,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-fo",
  "repositoryOf": 1,
